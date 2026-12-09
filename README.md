@@ -43,12 +43,16 @@ Aplikasi web berbasis **Laravel 11** dan **MySQL** untuk mengelola katalog buku,
    ```
 
 3. **Salin File Environment & Generate App Key**
-   - Terminal Cmder / Git Bash:
+   - **Windows CMD / Laragon Terminal:**
+     ```cmd
+     copy .env.example .env
+     php artisan key:generate
+     ```
+   - **Git Bash / Cmder:**
      ```bash
      cp .env.example .env
      php artisan key:generate
      ```
-   - *(Jika menggunakan CMD standar Windows, ganti `cp` menjadi `copy .env.example .env`)*
 
 4. **Konfigurasi Database & Session pada File `.env`**
    Buat database baru bernama `db_perpustakaan` di MySQL/phpMyAdmin, lalu buka file `.env` dan sesuaikan pengaturan berikut:
